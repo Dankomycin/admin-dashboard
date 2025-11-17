@@ -81,8 +81,7 @@ form > input {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    list-style-type: none;
-    
+    list-style-type: none; 
 }
 
 .name-plate > img {
@@ -91,6 +90,57 @@ form > input {
 
 .container {
     grid-area: 2 / 2 / 3 / 3;
+    display: grid;
+    grid-template: 50px 1fr 50px 1fr 50px / 8fr minmax(150px, 3fr);
     background-color: lightgray;
     padding: 16px;
+}
+
+.container > h3 {
+    align-self: end;
+    padding-bottom: 16px;
+}
+
+.container > h3:first-of-type {
+    grid-column: 1 / 2;
+}
+
+.container > h3:nth-of-type(2) {
+    grid-area: 1 / 2 / 2 / 3;
+}
+
+.container > h3:nth-of-type(3) {
+    grid-area: 3 / 2 / 4 / 3;
+}
+
+.announcements {
+    grid-area: 2 / 2 / 3 / 3;
+}
+
+.trending {
+    grid-area: 4 / 2 / 5 / 3;
+}
+
+.card-container {
+    grid-area: 2 / 1 / 5 / 2;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(auto-fit, 300px, 1fr);
+    gap: 16px;
+    padding-right: 16px;
+    
+}
+
+.card {
+    display: grid;
+    justify-content: end;
+    width: 300px;
+    background-color: goldenrod;
+
+}
+.inner-card {
+    display: grid;
+    grid-template-rows: 1fr 1fr 2fr;
+    width: 290px;
+    background-color: white;
 }
